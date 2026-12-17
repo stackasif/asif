@@ -828,8 +828,15 @@ header.site-header button {
 
 .contact-actions {
   display: flex;
-  gap: 28px;
+  flex-wrap: wrap;
+  gap: 24px 28px;
   align-items: center;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
 }
 
 .contact-actions button,
